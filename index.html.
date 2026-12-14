@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXTERMINADOR IA</title>
+<style>
+body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif;padding:20px}
+.container{max-width:700px;margin:auto}
+header{text-align:center;padding:20px}
+h1{color:#55e6a5;letter-spacing:2px}
+.card{background:#172238;padding:20px;border-radius:14px;margin:15px 0}
+select,button{padding:12px;border-radius:8px;border:0;margin:5px;background:#263957;color:white}
+button{background:#55b98c;color:#07150f;font-weight:bold}
+.metric{font-size:24px;font-weight:bold}
+.muted{color:#9aabc5;font-size:13px}
+.chart{height:180px;display:grid;place-items:center;border:1px dashed #50617e;border-radius:10px;text-align:center;color:#aab8cf}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>EXTERMINADOR IA</h1>
+<p class="muted">PAINEL DE ANÁLISE DE MERCADO</p>
+</header>
+
+<div class="card">
+<h3>Mercado</h3>
+<select id="market">
+<option>Criptomoedas</option>
+<option>Forex</option>
+</select>
+<select id="asset">
+<option>BTC/USD</option>
+<option>ETH/USD</option>
+<option>EUR/USD</option>
+<option>GBP/USD</option>
+</select>
+<h3>Tempo gráfico</h3>
+<button onclick="setTime('1 minuto')">1 MIN</button>
+<button onclick="setTime('5 minutos')">5 MIN</button>
+<p id="time">Período: 1 minuto</p>
+</div>
+
+<div class="card">
+<h3>Gráfico de mercado</h3>
+<div class="chart">Aguardando conexão com dados reais.</div>
+</div>
+
+<div class="card">
+<h3>Análise do mercado</h3>
+<p id="analysis">Nenhum dado recebido.</p>
+<p class="muted">Não há sinais de operação nem previsão de lucro neste protótipo.</p>
+</div>
+
+<div class="card">
+<h3>Controle de risco (simulação)</h3>
+<p>Stop diário: configurável</p>
+<p>Meta diária: configurável</p>
+<p class="muted">Não conectado a contas financeiras.</p>
+</div>
+</div>
+
+<script>
+function setTime(t){
+document.getElementById('time').innerText='Período: '+t;
+}
+</script>
+</body>
+</html>
